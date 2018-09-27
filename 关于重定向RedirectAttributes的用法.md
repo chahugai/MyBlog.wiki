@@ -19,9 +19,9 @@
 	
 	redirectAttributes.addFlashAttributie("param2",value2);
 	
-	return:"redirect：/path/list.jsp" 
+	return:"redirect：/path/list.html" 
 
-在以上参数均可在list.jsp页面使用EL表达式获取到参数值${param}
+在以上参数均可在页面使用EL表达式获取到参数值${param}
 ---
 #### controller获得redirectAttributes重定向的值例如：    
 	redirectAttributes.addFlashAttributie("param1",value1);
@@ -39,5 +39,7 @@
 	
 	}
 通过在controller中的list方法体中可以获取到参数值。
+
+####  但是， 但是 当刷新页面时，addFlashAttributie值会丢失，此时要通过`@ModelAttribute("combineRedeemName") String combineRedeemName`从入参中捕获传值
 
 > https://blog.csdn.net/zhaiax672/article/details/71435604

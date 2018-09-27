@@ -40,6 +40,6 @@
 	}
 通过在controller中的list方法体中可以获取到参数值。
 
-####  但是， 但是 当刷新页面时，addFlashAttributie值会丢失，此时要通过`@ModelAttribute("combineRedeemName") String combineRedeemName`从入参中捕获传值
+####  但是， 但是 当刷新页面时，addFlashAttributie值会丢失
 
 > https://blog.csdn.net/zhaiax672/article/details/71435604

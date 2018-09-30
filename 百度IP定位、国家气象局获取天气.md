@@ -52,7 +52,8 @@
 	    },  
 	    status: 0    #结果状态返回码  
 	}
-###  第二步：通过国家气象局API获取天气信息(太坑了  已经不更新数据了，但接口依然能用  城里套路深)
+###  第二步：通过国家气象局API获取天气信息    
+(太坑了  已经不更新数据了，但接口依然能用  城里套路深)    
 此处主要操靠下方两个博客，不再详述
 > http://lbsyun.baidu.com/index.php?title=webapi/ip-api    
 > https://www.cnblogs.com/wangjingblogs/p/3192953.html?tdsourcetag=s_pctim_aiomsg    

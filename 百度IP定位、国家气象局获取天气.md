@@ -1,7 +1,7 @@
 ## 通过IP定位，并获取当地的天气
 *** 
 在网站中若想获取登陆地点的天气，需要通过两个步骤进行操作    
-### 通过用户IP定位获取登陆地址   
+### 第一步：通过用户IP定位获取登陆地址   
 通过百度地图API-->IP定位获取用户的登陆地址，其restAPI是：    
 	http://api.map.baidu.com/location/ip //HTTP协议 
 	
@@ -52,7 +52,7 @@
 	    },  
 	    status: 0    #结果状态返回码  
 	}
-###  通过国家气象局API获取天气信息
+###  第二步：通过国家气象局API获取天气信息
 此处主要操靠下方两个博客，不再详述
 > http://lbsyun.baidu.com/index.php?title=webapi/ip-api    
 > https://www.cnblogs.com/wangjingblogs/p/3192953.html?tdsourcetag=s_pctim_aiomsg    

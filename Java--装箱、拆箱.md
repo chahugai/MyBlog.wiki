@@ -1,1 +1,1 @@
-waite
+Wait a moment
